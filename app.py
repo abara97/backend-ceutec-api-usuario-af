@@ -4,9 +4,9 @@ from conexion import ConexionDB
 
 app = Flask(__name__)
 
-app.config['MYSQL_HOST'] = 'localhost'
+app.config['MYSQL_HOST'] = 'turntable.proxy.rlwy.net'
 app.config['MYSQL_USER'] = 'root'
-app.config['MYSQL_PASSWORD'] = 'Admin1234'
+app.config['MYSQL_PASSWORD'] = 'RgvImxKDORMcKNtQAPdBixzpwvyzjfG'
 app.config['MYSQL_DB'] = 'VENTAS'
 
 db = ConexionDB(
